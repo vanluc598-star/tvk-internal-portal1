@@ -1,1 +1,24 @@
 
+{
+  "name": "TVK Internal Portal",
+  "short_name": "TVK Portal",
+  "description": "Cổng thông tin nội bộ Trường Trương Vĩnh Ký",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#102b50",
+  "theme_color": "#102b50",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
